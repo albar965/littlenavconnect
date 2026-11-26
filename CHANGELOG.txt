@@ -4,6 +4,15 @@ This text is partially Markdown, hence sometimes strange formatting.
 
 ===============================================================================
 
+# Version 3.2.4.beta
+
+* Updated translation files and finished German translation.
+* Now hiding windows early when exiting.
+* Now using Qt 6.12.0.
+* Enabled crash detection again.
+
+===============================================================================
+
 # Version 3.2.3.beta
 
 * Support to transfer historical weather of X-Plane 12.
