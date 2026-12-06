@@ -59,9 +59,6 @@ const QLatin1String STARTUP_COMMAND_WRITE_WHAZZUP("write-whazzup");
 const QLatin1String STARTUP_COMMAND_WRITE_WHAZZUP_SPEED("write-whazzup-speed");
 const QLatin1String STARTUP_COMMAND_REPLAY_GUI("replay-gui");
 
-// "master" or "release/3.2" VERSION_NUMBER_TODO update branch
-const static QLatin1String HELP_BRANCH("release/3.2");
-
 #if defined(WINARCH64)
 const QLatin1String SIMCONNECT_DLL_NAME("SimConnect_msfs_2020.dll");
 #else
@@ -69,9 +66,10 @@ const QLatin1String SIMCONNECT_DLL_NAME("SimConnect.dll");
 #endif
 
 /* Important: keep slash at the end. Otherwise browser might not display the page properly */
-const QString HELP_ONLINE_URL("https://www.littlenavmap.org/manuals/littlenavconnect/" + lnc::HELP_BRANCH + "/${LANG}/");
+// "master" or "release/3.2" VERSION_NUMBER_TODO update branch
+const QLatin1String HELP_ONLINE_URL("https://www.littlenavmap.org/manuals/littlenavconnect/release/3.2/${LANG}/");
 
-const QString HELP_OFFLINE_FILE("help/little-navconnect-user-manual-${LANG}.pdf");
+const QLatin1String HELP_OFFLINE_FILE("help/little-navconnect-user-manual-${LANG}.pdf");
 
 } // namespace lnc
 

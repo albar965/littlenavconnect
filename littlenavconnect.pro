@@ -47,7 +47,7 @@
 # =============================================================================
 
 # Define program version here VERSION_NUMBER_TODO
-VERSION_NUMBER=3.2.5.rc1
+VERSION_NUMBER=3.2.5
 
 QT += core gui xml network svg widgets
 
