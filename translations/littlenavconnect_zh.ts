@@ -163,13 +163,13 @@
     </message>
     <message>
         <location filename="../src/mainwindow.cpp" line="114"/>
-        <location filename="../src/mainwindow.cpp" line="611"/>
+        <location filename="../src/mainwindow.cpp" line="613"/>
         <source> 64-bit</source>
         <translation> 64位</translation>
     </message>
     <message>
         <location filename="../src/mainwindow.cpp" line="116"/>
-        <location filename="../src/mainwindow.cpp" line="613"/>
+        <location filename="../src/mainwindow.cpp" line="615"/>
         <source> 32-bit</source>
         <translation> 32位</translation>
     </message>
@@ -194,96 +194,96 @@
         <translation>通过 SimConnect 连接至 FSX/P3D.</translation>
     </message>
     <message>
-        <location filename="../src/mainwindow.cpp" line="356"/>
+        <location filename="../src/mainwindow.cpp" line="358"/>
         <source>Connecting to MSFS using SimConnect.</source>
         <translation>通过 SimConnect 连接至 MSFS.</translation>
     </message>
     <message>
-        <location filename="../src/mainwindow.cpp" line="358"/>
+        <location filename="../src/mainwindow.cpp" line="360"/>
         <source>Connecting to FSX or Prepar3D using SimConnect.</source>
         <translation>通过 SimConnect 连接至 FSX 或 Prepar3D.</translation>
     </message>
     <message>
-        <location filename="../src/mainwindow.cpp" line="365"/>
+        <location filename="../src/mainwindow.cpp" line="367"/>
         <source>Connecting to X-Plane using the Little Xpconnect plugin.</source>
         <translation>通过 Little Xpconnect 插件连接至 X-Plane.</translation>
     </message>
     <message>
-        <location filename="../src/mainwindow.cpp" line="382"/>
+        <location filename="../src/mainwindow.cpp" line="384"/>
         <source>Save Replay</source>
         <translation>保存回放</translation>
     </message>
     <message>
-        <location filename="../src/mainwindow.cpp" line="382"/>
-        <location filename="../src/mainwindow.cpp" line="397"/>
+        <location filename="../src/mainwindow.cpp" line="384"/>
+        <location filename="../src/mainwindow.cpp" line="399"/>
         <source>Replay Files (*.replay);;All Files (*)</source>
         <translation>回放文件（*.replay）;;所有文件 (*)</translation>
     </message>
     <message>
-        <location filename="../src/mainwindow.cpp" line="397"/>
+        <location filename="../src/mainwindow.cpp" line="399"/>
         <source>Open Replay</source>
         <translation>打开回放</translation>
     </message>
     <message>
-        <location filename="../src/mainwindow.cpp" line="470"/>
+        <location filename="../src/mainwindow.cpp" line="472"/>
         <source>There are still applications connected.
 Really change the Network Port?</source>
         <translation>有程序还在连接中。
 真的要改变网络端口号吗？</translation>
     </message>
     <message>
-        <location filename="../src/mainwindow.cpp" line="472"/>
-        <location filename="../src/mainwindow.cpp" line="743"/>
-        <location filename="../src/mainwindow.cpp" line="788"/>
+        <location filename="../src/mainwindow.cpp" line="474"/>
+        <location filename="../src/mainwindow.cpp" line="745"/>
+        <location filename="../src/mainwindow.cpp" line="790"/>
         <source>Do not &amp;show this dialog again.</source>
         <translation>不要再显示这个对话框(&amp;S)。</translation>
     </message>
     <message>
-        <location filename="../src/mainwindow.cpp" line="540"/>
+        <location filename="../src/mainwindow.cpp" line="542"/>
         <source>- %1</source>
         <translation>- %1</translation>
     </message>
     <message>
-        <location filename="../src/mainwindow.cpp" line="741"/>
+        <location filename="../src/mainwindow.cpp" line="743"/>
         <source>The program will keep running in the system tray.
 Select &quot;Quit&quot; in the context menu of the system tray entry to terminate the program.</source>
         <translation>程序将继续在系统托盘中运行。
 在系统托盘图标的右键菜单中选择 &quot;退出&quot; 以终止程序。</translation>
     </message>
     <message>
-        <location filename="../src/mainwindow.cpp" line="786"/>
+        <location filename="../src/mainwindow.cpp" line="788"/>
         <source>There are still applications connected.
 Really Quit?</source>
         <translation>有程序还在连接中。
 真的要退出？</translation>
     </message>
     <message>
-        <location filename="../src/mainwindow.cpp" line="800"/>
+        <location filename="../src/mainwindow.cpp" line="802"/>
         <source>&amp;Hide Window</source>
         <translation>隐藏窗口(&amp;H)</translation>
     </message>
     <message>
-        <location filename="../src/mainwindow.cpp" line="800"/>
+        <location filename="../src/mainwindow.cpp" line="802"/>
         <source>&amp;Restore Window</source>
         <translation>还原窗口(&amp;R)</translation>
     </message>
     <message>
-        <location filename="../src/mainwindow.cpp" line="851"/>
+        <location filename="../src/mainwindow.cpp" line="853"/>
         <source>&amp;Restore</source>
         <translation>还原(&amp;R)</translation>
     </message>
     <message>
-        <location filename="../src/mainwindow.cpp" line="619"/>
+        <location filename="../src/mainwindow.cpp" line="621"/>
         <source>Version %1 (revision %2).</source>
         <translation>版本 %1（修点版本 %2）。</translation>
     </message>
     <message>
-        <location filename="../src/mainwindow.cpp" line="623"/>
+        <location filename="../src/mainwindow.cpp" line="625"/>
         <source>Data Version %1. Reply Version %2.</source>
         <translation>数据版本 %1。回放版本 %2。</translation>
     </message>
     <message>
-        <location filename="../src/mainwindow.cpp" line="691"/>
+        <location filename="../src/mainwindow.cpp" line="693"/>
         <source>Starting server. This can take some time ...</source>
         <translation>正在启动服务器。这可能需要一些时间 ...</translation>
     </message>
@@ -292,7 +292,7 @@ Really Quit?</source>
         <translation type="vanished">正在启动服务器。这可能需要最多一分钟 ...</translation>
     </message>
     <message>
-        <location filename="../src/mainwindow.cpp" line="706"/>
+        <location filename="../src/mainwindow.cpp" line="708"/>
         <source>Server running.</source>
         <translation>服务器已在运行。</translation>
     </message>

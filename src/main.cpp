@@ -157,7 +157,7 @@ int main(int argc, char *argv[])
       // Load local and Qt system translations from various places
       Translator::load(Settings::instance().valueStr(lnc::SETTINGS_OPTIONS_LANGUAGE, QString()), {"atools"});
 
-#ifndef DEBUG_DISABLE_CRASH_REPORT
+#ifdef DEBUG_ENABLE_NAVCONNECT_CRASH_REPORT
       QStringList crashReportFiles;
 
       // Settings and files have to be saved before
