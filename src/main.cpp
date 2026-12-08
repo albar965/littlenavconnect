@@ -210,8 +210,6 @@ int main(int argc, char *argv[])
   atools::util::crashhandler::clearStackTrace(Settings::getConfigFilename(lnc::STACKTRACE_SUFFIX, lnc::CRASHREPORTS_DIR));
   MainWindow::deInitDataExchange();
 
-  atools::gui::Application::recordExit();
-
   qDebug() << "app.exec() done, retval is" << retval << (retval == 0 ? "(ok)" : "(error)");
 
   return retval;

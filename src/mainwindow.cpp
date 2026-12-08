@@ -284,6 +284,8 @@ void MainWindow::deInit()
     atools::util::SignalHandler::deleteInstance();
 #endif
 
+    atools::gui::Application::recordExit();
+
     atools::logging::LoggingGuiAbortHandler::resetGuiAbortFunction();
   }
 
