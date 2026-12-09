@@ -46,12 +46,12 @@
     <message>
         <location filename="../mainwindow.ui" line="139"/>
         <source>&amp;About Little Navconnect</source>
-        <translation>&amp;Sobre o Little NavConnect</translation>
+        <translation>&amp;Sobre o Little Navconnect</translation>
     </message>
     <message>
         <location filename="../mainwindow.ui" line="148"/>
         <source>About &amp;Qt</source>
-        <translation>Sobre &amp;Qt</translation>
+        <translation>Sobre o &amp;Qt</translation>
     </message>
     <message>
         <location filename="../mainwindow.ui" line="157"/>
@@ -85,12 +85,12 @@
     <message>
         <location filename="../mainwindow.ui" line="162"/>
         <source>&amp;Reset Messages</source>
-        <translation>&amp;Resetar Mensagens</translation>
+        <translation>&amp;Redefinir Mensagens</translation>
     </message>
     <message>
         <location filename="../mainwindow.ui" line="171"/>
         <source>&amp;Options ...</source>
-        <translation>&amp;Opçôes ...</translation>
+        <translation>&amp;Opções ...</translation>
     </message>
     <message>
         <location filename="../mainwindow.ui" line="174"/>
@@ -99,7 +99,7 @@
     </message>
     <message>
         <source>&amp;Options</source>
-        <translation type="vanished">&amp;Opçôes</translation>
+        <translation type="vanished">&amp;Opções</translation>
     </message>
     <message>
         <location filename="../mainwindow.ui" line="179"/>
@@ -139,7 +139,7 @@
         <location filename="../src/mainwindow.cpp" line="181"/>
         <source>Connect to FSX, Prepar3D or Microsoft Flight Simulator 2020 using SimConnect.</source>
         <oldsource>Connect to FSX or Prepar3D using SimConnect.</oldsource>
-        <translation>Conectar ao FSX Prepar3D ou Microsoft Flight Simulator 2020 usando SimConnect.</translation>
+        <translation>Conectar ao FSX, Prepar3D ou Microsoft Flight Simulator 2020 usando o SimConnect.</translation>
     </message>
     <message>
         <location filename="../mainwindow.ui" line="224"/>
@@ -154,7 +154,7 @@
     <message>
         <location filename="../mainwindow.ui" line="235"/>
         <source>Connect to X-Plane using the Little Xpconnect plugin.</source>
-        <translation>Conectado com o X-Plane usando o pluguin Little Xpconnect.</translation>
+        <translation>Conectar ao X-Plane usando o plugin Little Xpconnect.</translation>
     </message>
     <message>
         <location filename="../mainwindow.ui" line="238"/>
@@ -181,7 +181,7 @@
     <message>
         <location filename="../src/mainwindow.cpp" line="175"/>
         <source>Connect to Microsoft Flight Simulator 2020 using SimConnect.</source>
-        <translation>Conecte-se ao Microsoft Flight Simulator 2020 usando o SimConnect.</translation>
+        <translation>Conectar ao Microsoft Flight Simulator 2020 usando o SimConnect.</translation>
     </message>
     <message>
         <location filename="../src/mainwindow.cpp" line="177"/>
@@ -191,7 +191,7 @@
     <message>
         <location filename="../src/mainwindow.cpp" line="178"/>
         <source>Connect to FSX or Prepar3D using SimConnect.</source>
-        <translation>Conecte-se ao FSX ou Prepar3D usando o SimConnect.</translation>
+        <translation>Conectar ao FSX ou Prepar3D usando o SimConnect.</translation>
     </message>
     <message>
         <location filename="../src/mainwindow.cpp" line="358"/>
@@ -201,12 +201,12 @@
     <message>
         <location filename="../src/mainwindow.cpp" line="360"/>
         <source>Connecting to FSX or Prepar3D using SimConnect.</source>
-        <translation>Conectando com o FSX ou Prepar3D usando SimConnect.</translation>
+        <translation>Conectando-se ao FSX ou Prepar3D usando o SimConnect.</translation>
     </message>
     <message>
         <location filename="../src/mainwindow.cpp" line="367"/>
         <source>Connecting to X-Plane using the Little Xpconnect plugin.</source>
-        <translation>Conectando com o X-Plane usando o pluguin Xpconnect.</translation>
+        <translation>Conectando-se ao X-Plane usando o plugin Little Xpconnect.</translation>
     </message>
     <message>
         <location filename="../src/mainwindow.cpp" line="384"/>
@@ -217,7 +217,7 @@
         <location filename="../src/mainwindow.cpp" line="384"/>
         <location filename="../src/mainwindow.cpp" line="399"/>
         <source>Replay Files (*.replay);;All Files (*)</source>
-        <translation>Arquivo de Repetição (*.replay);;Todos os Arquivos (*)</translation>
+        <translation>Arquivos de Repetição (*.replay);;Todos os Arquivos (*)</translation>
     </message>
     <message>
         <location filename="../src/mainwindow.cpp" line="399"/>
@@ -228,15 +228,15 @@
         <location filename="../src/mainwindow.cpp" line="472"/>
         <source>There are still applications connected.
 Really change the Network Port?</source>
-        <translation>O programa ainda está conectado.
-Você deseja realmente muda a porta da rede?</translation>
+        <translation>Ainda há aplicativos conectados.
+Deseja realmente alterar a porta de rede?</translation>
     </message>
     <message>
         <location filename="../src/mainwindow.cpp" line="474"/>
         <location filename="../src/mainwindow.cpp" line="745"/>
         <location filename="../src/mainwindow.cpp" line="790"/>
         <source>Do not &amp;show this dialog again.</source>
-        <translation>Não &amp;mostrar esse diálogo novamente.</translation>
+        <translation>Não &amp;exibir este diálogo novamente.</translation>
     </message>
     <message>
         <location filename="../src/mainwindow.cpp" line="542"/>
@@ -247,20 +247,20 @@ Você deseja realmente muda a porta da rede?</translation>
         <location filename="../src/mainwindow.cpp" line="743"/>
         <source>The program will keep running in the system tray.
 Select &quot;Quit&quot; in the context menu of the system tray entry to terminate the program.</source>
-        <translation>O programa continuará rodando na bandeja do sistema.
-Selecione “Sair” no menu de contexto da entrada da bandeja do sistema para terminar o programa.</translation>
+        <translation>O programa continuará em execução na bandeja do sistema.
+Selecione &quot;Sair&quot; no menu de contexto da entrada na bandeja do sistema para encerrar o programa.</translation>
     </message>
     <message>
         <location filename="../src/mainwindow.cpp" line="788"/>
         <source>There are still applications connected.
 Really Quit?</source>
-        <translation>O programa ainda está conectado.
-Você deseja sair?</translation>
+        <translation>Ainda há aplicativos conectados.
+Deseja realmente sair?</translation>
     </message>
     <message>
         <location filename="../src/mainwindow.cpp" line="802"/>
         <source>&amp;Hide Window</source>
-        <translation>&amp;Esconder Janela</translation>
+        <translation>&amp;Ocultar Janela</translation>
     </message>
     <message>
         <location filename="../src/mainwindow.cpp" line="802"/>
@@ -275,17 +275,17 @@ Você deseja sair?</translation>
     <message>
         <location filename="../src/mainwindow.cpp" line="621"/>
         <source>Version %1 (revision %2).</source>
-        <translation>Versão %1 (revisão%2).</translation>
+        <translation>Versão %1 (revisão %2).</translation>
     </message>
     <message>
         <location filename="../src/mainwindow.cpp" line="625"/>
         <source>Data Version %1. Reply Version %2.</source>
-        <translation>Data da Versão %1. Versão repitida %2.</translation>
+        <translation>Versão dos Dados %1. Versão de Resposta %2.</translation>
     </message>
     <message>
         <location filename="../src/mainwindow.cpp" line="693"/>
         <source>Starting server. This can take some time ...</source>
-        <translation>Inicializando servidor. Isso pode levar um tempo ...</translation>
+        <translation>Iniciando o servidor. Isso pode levar algum tempo ...</translation>
     </message>
     <message>
         <source>Starting server. This can take up to a minute ...</source>
@@ -294,7 +294,7 @@ Você deseja sair?</translation>
     <message>
         <location filename="../src/mainwindow.cpp" line="708"/>
         <source>Server running.</source>
-        <translation>Servidor em funcionamento.</translation>
+        <translation>Servidor em execução.</translation>
     </message>
 </context>
 <context>
@@ -308,26 +308,26 @@ Você deseja sair?</translation>
         <location filename="../optionsdialog.ui" line="60"/>
         <location filename="../optionsdialog.ui" line="63"/>
         <source>Deselect to disable fetching and transmission of AI or multiplayer aircraft</source>
-        <translation>Desmarque para desativar a busca e transmissão de AI ou aeronave do Multiplayer</translation>
+        <translation>Desmarque para desativar a busca e a transmissão de aeronaves de IA ou multiplayer</translation>
     </message>
     <message>
         <location filename="../optionsdialog.ui" line="66"/>
         <source>Fetch AI or &amp;multiplayer aircraft</source>
         <oldsource>Fetch AI or multiplayer &amp;aircraft</oldsource>
-        <translation>Buscar AI ou &amp;aeronave multiplayer</translation>
+        <translation>Buscar aeronaves de IA ou &amp;multiplayer</translation>
     </message>
     <message>
         <source>Allowed range is 50 milliseconds up to 2 seconds.
 Little Navconnect fetches data from Flight Simulator and sends it to all clients (i.e. Little Navmap) using this time interval.</source>
         <oldsource>Allowed range is 50 milliseconds up to 2 seconds. 
 Little Navconnect fetches data from Flight Simulator and sends it to all clients (i.e. Little Navmap) using this time interval.</oldsource>
-        <translation type="obsolete">O alcance permitido é de 50 milissegundos até 2 segundos.
-O Little Navconnect obtém dados do Flight Simulator e os envia para todos os clientes (ou seja, Little Navmap) usando este intervalo de tempo.</translation>
+        <translation type="obsolete">O intervalo permitido é de 50 milissegundos até 2 segundos.
+O Little Navconnect busca dados do Flight Simulator e os envia a todos os clientes (ou seja, Little Navmap) usando este intervalo de tempo.</translation>
     </message>
     <message>
         <location filename="../optionsdialog.ui" line="28"/>
         <source>Allowed range is 50 milliseconds up to 2 seconds.  Little Navconnect fetches data from Flight Simulator and sends it to all clients (i.e. Little Navmap) using this time interval.</source>
-        <translation>O alcance permitido é de 50 milissegundos até 2 segundos. O Little Navconnect obtém dados do Flight Simulator e os envia para todos os clientes (ou seja, Little Navmap) usando este intervalo de tempo.</translation>
+        <translation>O intervalo permitido é de 50 milissegundos até 2 segundos. O Little Navconnect busca dados do Flight Simulator e os envia a todos os clientes (ou seja, Little Navmap) usando este intervalo de tempo.</translation>
     </message>
     <message>
         <location filename="../optionsdialog.ui" line="31"/>
@@ -338,19 +338,19 @@ O Little Navconnect obtém dados do Flight Simulator e os envia para todos os cl
         <location filename="../optionsdialog.ui" line="76"/>
         <source>Select this if you do not want to reveal your hostname or IP address in the log window.
 This can be useful for streaming sessions where others can see your desktop.</source>
-        <translation>Selecione isso se você não quiser revelar seu nome de host ou endereço IP na janela de registro.
-Isso pode ser útil para sessões de transmissão onde outros podem ver seu computador.</translation>
+        <translation>Selecione isso se não quiser revelar o nome do host ou o endereço IP na janela de log.
+Isso pode ser útil em transmissões em que outras pessoas possam ver sua área de trabalho.</translation>
     </message>
     <message>
         <location filename="../optionsdialog.ui" line="80"/>
         <source>Select this if you do not want to reveal your hostname or IP address in the log window.\nThis can be useful for streaming sessions where others can see your desktop.</source>
         <translatorcomment>Selecione isso se você não quiser revelar seu nome de host ou endereço IP na janela de log.\nIsso pode ser útil para sessões de transmissão em que outros possam ver o seu computador.</translatorcomment>
-        <translation></translation>
+        <translation>Selecione isso se não quiser revelar o nome do host ou o endereço IP na janela de log.\nIsso pode ser útil em transmissões em que outras pessoas possam ver sua área de trabalho.</translation>
     </message>
     <message>
         <location filename="../optionsdialog.ui" line="83"/>
         <source>&amp;Hide hostname and IP in log window</source>
-        <translation>&amp;Ocultar nome do host e IP na janela de registro</translation>
+        <translation>&amp;Ocultar nome do host e IP na janela de log</translation>
     </message>
     <message>
         <location filename="../optionsdialog.ui" line="50"/>
@@ -367,10 +367,10 @@ FSX, P3D and MSFS allow a maximum of 105 NM.</source>
 Using higher values with a lot of AI or multiplayer aircraft might induce stutters in the simulator.
 The unit is always nautical miles (1 NM equals to 1852 km).
 FSX, P3D and MSFS allow a maximum of 105 NM.</oldsource>
-        <translation>Altere o raio ao redor da aeronave do usuário que é usado para incluir AI ou aeronaves multiplayer.
-Usar valores mais altos com muito AI ou aeronaves multiplayer pode induzir a &quot;lags&quot; no simulador.
-A unidade é sempre milhas náuticas (1 NM é igual a 1,852 km).
-FSX, P3D e MSFS permitem um máximo de 105 NM.</translation>
+        <translation>Altera o raio ao redor da aeronave do usuário usado para incluir aeronaves de IA ou multiplayer.
+Usar valores altos com muitas aeronaves de IA ou multiplayer pode causar engasgos no simulador.
+A unidade é sempre milhas náuticas (1 NM equivale a 1,852 km).
+FSX, P3D e MSFS permitem no máximo 105 NM.</translation>
     </message>
     <message>
         <location filename="../optionsdialog.ui" line="143"/>
@@ -380,7 +380,7 @@ FSX, P3D e MSFS permitem um máximo de 105 NM.</translation>
     <message>
         <location filename="../optionsdialog.ui" line="162"/>
         <source>&amp;Update Time Interval:</source>
-        <translation>&amp;Intervalo de tempo para atualização:</translation>
+        <translation>&amp;Intervalo de Tempo de Atualização:</translation>
     </message>
     <message>
         <location filename="../optionsdialog.ui" line="90"/>
@@ -392,7 +392,7 @@ Change this value only if another application occupies this port and
 you get an error message like &quot;The bound address is already in use&quot;.</oldsource>
         <translation>Normalmente, isso pode ser deixado no padrão.
 Altere este valor apenas se outro aplicativo ocupar esta porta e
-se você recebe uma mensagem de erro como &quot;O endereço vinculado já está em uso&quot;.</translation>
+você receber uma mensagem de erro como &quot;The bound address is already in use&quot;.</translation>
     </message>
     <message>
         <location filename="../optionsdialog.ui" line="22"/>
@@ -401,31 +401,31 @@ Little Navconnect fetches data from Flight Simulator and sends it to all clients
 Lower values will result in a more fluid aircraft movement but can potentially induce stutters in the simulator.
 Use higher values (i.e. slower update rates) if you have a slow network or experience problems.</source>
         <translation>O intervalo permitido é de 50 a 5.000 milissegundos (5 segundos).
-Little Navconnect busca dados do Flight Simulator e os envia para todos os clientes (ou seja, Little Navmap) usando este intervalo de tempo.
-Valores mais baixos resultarão em um movimento mais fluido da aeronave, mas podem potencialmente induzir lags no simulador.
-Use valores mais altos (ou seja, taxas de atualização mais lentas) se você tiver uma rede lenta ou tiver problemas.</translation>
+O Little Navconnect busca dados do Flight Simulator e os envia a todos os clientes (ou seja, Little Navmap) usando este intervalo de tempo.
+Valores menores resultam em um movimento mais fluido da aeronave, mas podem causar engasgos no simulador.
+Use valores maiores (ou seja, taxas de atualização mais lentas) se tiver uma rede lenta ou problemas.</translation>
     </message>
     <message>
         <location filename="../optionsdialog.ui" line="95"/>
         <source>This can normally be left at default.\nChange this value only if another application occupies this port and \nyou get an error message like &quot;The bound address is already in use&quot;.</source>
-        <translation>Isso normalmente pode ser deixado em padrão.\nMude esse valor somente se outro aplicativo ocupar esta porta e \nvocê receber uma mensagem de erro como &quot;O endereço já está em uso&quot;.</translation>
+        <translation>Normalmente, isso pode ser deixado no padrão.\nAltere este valor apenas se outro aplicativo ocupar esta porta e \nvocê receber uma mensagem de erro como &quot;The bound address is already in use&quot;.</translation>
     </message>
     <message>
         <location filename="../optionsdialog.ui" line="111"/>
         <source>&amp;AI fetch radius (not used for X-Plane):</source>
-        <translation>&amp;Raio de busca AI (não usado para X-Plane):</translation>
+        <translation>&amp;Raio de busca de IA (não usado no X-Plane):</translation>
     </message>
     <message>
         <location filename="../optionsdialog.ui" line="121"/>
         <location filename="../optionsdialog.ui" line="124"/>
         <source>Deselect to disable fetching and transmission of AI or multiplayer ships. This option does not apply to X-Plane.</source>
-        <translation>Desmarque para desativar a busca e transmissão de AI  e outros jogadores. Esta opção não se aplica ao X-Plane.</translation>
+        <translation>Desmarque para desativar a busca e a transmissão de embarcações de IA ou multiplayer. Esta opção não se aplica ao X-Plane.</translation>
     </message>
     <message>
         <location filename="../optionsdialog.ui" line="127"/>
         <source>Fetch AI or multiplayer &amp;ships</source>
         <oldsource>Fetch AI or multiplayer</oldsource>
-        <translation>Buscar AI ou &amp;navios no multiplayer</translation>
+        <translation>Buscar &amp;embarcações de IA ou multiplayer</translation>
     </message>
 </context>
 <context>
@@ -433,12 +433,12 @@ Use valores mais altos (ou seja, taxas de atualização mais lentas) se você ti
     <message>
         <location filename="../src/main.cpp" line="120"/>
         <source>Log files:</source>
-        <translation>Logue de arquivos:</translation>
+        <translation>Arquivos de log:</translation>
     </message>
     <message>
         <location filename="../src/main.cpp" line="122"/>
         <source>Configuration:</source>
-        <translation>Configurações:</translation>
+        <translation>Configuração:</translation>
     </message>
     <message>
         <source>%1 - Error</source>
@@ -446,17 +446,17 @@ Use valores mais altos (ou seja, taxas de atualização mais lentas) se você ti
     </message>
     <message>
         <source>%1 is already running.</source>
-        <translation type="vanished">%1 Já está funcionando.</translation>
+        <translation type="vanished">%1 já está em execução.</translation>
     </message>
     <message>
         <source>&lt;p style=&apos;white-space:pre&apos;&gt;is the Flight Simulator Network agent for Little Navmap.&lt;/p&gt;&lt;p&gt;This software is licensed under &lt;a href=&quot;http://www.gnu.org/licenses/gpl-3.0&quot;&gt;GPL3&lt;/a&gt; or any later version.&lt;/p&gt;&lt;p&gt;The source code for this application is available at &lt;a href=&quot;https://github.com/albar965&quot;&gt;GitHub&lt;/a&gt;.&lt;/p&gt;&lt;p&gt;More about my projects at &lt;a href=&quot;https://www.littlenavmap.org&quot;&gt;www.littlenavmap.org&lt;/a&gt;.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Copyright 2015-2025 Alexander Barthel&lt;/b&gt;&lt;/p&gt;</source>
         <oldsource>&lt;p style=&apos;white-space:pre&apos;&gt;is the Flight Simulator Network agent for Little Navmap.&lt;/p&gt;&lt;p&gt;This software is licensed under &lt;a href=&quot;http://www.gnu.org/licenses/gpl-3.0&quot;&gt;GPL3&lt;/a&gt; or any later version.&lt;/p&gt;&lt;p&gt;The source code for this application is available at &lt;a href=&quot;https://github.com/albar965&quot;&gt;GitHub&lt;/a&gt;.&lt;/p&gt;&lt;p&gt;More about my projects at &lt;a href=&quot;https://www.littlenavmap.org&quot;&gt;www.littlenavmap.org&lt;/a&gt;.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Copyright 2015-2025 Alexander Barthel&lt;/b&gt;&lt;/p&gt;</oldsource>
-        <translation type="vanished">&lt;p&gt;Server Flight Simulator Network para Little Navmap.&lt;/p&gt;&lt;p&gt;Este software está licenciado sob &lt;a href=&quot;http://www.gnu.org/licenses/gpl-3.0&quot;&gt; GPL3&lt;/a&gt; ou qualquer versão posterior.&lt;/p&gt;&lt;p&gt;O código-fonte para este aplicativo está disponível em &lt;a href=&quot;https://github.com/albar965&quot;&gt;GitHub&lt;/a&gt;.&lt;/p&gt;&lt;p&gt;Mais sobre meus projetos em &lt;a href=&quot;https://www.littlenavmap.org&quot;&gt;www.littlenavmap.org&lt;/a&gt;.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Copyright 2015-2025 Alexander Barthel&lt;/b&gt;&lt;/p&gt;</translation>
+        <translation type="vanished">&lt;p&gt;Agente de rede do Flight Simulator para o Little Navmap.&lt;/p&gt;&lt;p&gt;Este software é licenciado sob a &lt;a href=&quot;http://www.gnu.org/licenses/gpl-3.0&quot;&gt;GPL3&lt;/a&gt; ou qualquer versão posterior.&lt;/p&gt;&lt;p&gt;O código-fonte deste aplicativo está disponível no &lt;a href=&quot;https://github.com/albar965&quot;&gt;GitHub&lt;/a&gt;.&lt;/p&gt;&lt;p&gt;Mais sobre meus projetos em &lt;a href=&quot;https://www.littlenavmap.org&quot;&gt;www.littlenavmap.org&lt;/a&gt;.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Copyright 2015-2025 Alexander Barthel&lt;/b&gt;&lt;/p&gt;</translation>
     </message>
     <message>
         <location filename="../src/main.cpp" line="76"/>
         <source>Save replay data to &lt;file&gt;.</source>
-        <translation>Salve os dados de repetição em  &lt;file&gt;.</translation>
+        <translation>Salvar dados de repetição em &lt;file&gt;.</translation>
     </message>
     <message>
         <location filename="../src/main.cpp" line="77"/>
@@ -468,12 +468,12 @@ Use valores mais altos (ou seja, taxas de atualização mais lentas) se você ti
     <message>
         <location filename="../src/main.cpp" line="80"/>
         <source>Load replay data from &lt;file&gt;.</source>
-        <translation>Carregar os dados de repetição para &lt;file&gt;.</translation>
+        <translation>Carregar dados de repetição de &lt;file&gt;.</translation>
     </message>
     <message>
         <location filename="../src/main.cpp" line="84"/>
         <source>Use speed factor &lt;speed&gt; for replay.</source>
-        <translation>Use o fator de velocidade &lt;speed&gt; para a repetição.</translation>
+        <translation>Usar fator de velocidade &lt;speed&gt; para repetição.</translation>
     </message>
     <message>
         <location filename="../src/main.cpp" line="85"/>
@@ -483,12 +483,12 @@ Use valores mais altos (ou seja, taxas de atualização mais lentas) se você ti
     <message>
         <location filename="../src/main.cpp" line="89"/>
         <source>Update whazzup file &lt;file&gt; using VATSIM format during replay.</source>
-        <translation>Atualize o arquivo whazzup &lt;arquivo&gt; usando o formato VATSIM durante a reprodução.</translation>
+        <translation>Atualizar arquivo whazzup &lt;file&gt; usando formato VATSIM durante a repetição.</translation>
     </message>
     <message>
         <location filename="../src/main.cpp" line="94"/>
         <source>Update whazzup file every &lt;seconds&gt; during replay.</source>
-        <translation>Atualize o arquivo whazzup a cada &lt;segundos&gt; durante o replay.</translation>
+        <translation>Atualizar arquivo whazzup a cada &lt;seconds&gt; durante a repetição.</translation>
     </message>
     <message>
         <location filename="../src/main.cpp" line="95"/>
@@ -498,17 +498,17 @@ Use valores mais altos (ou seja, taxas de atualização mais lentas) se você ti
     <message>
         <location filename="../src/main.cpp" line="98"/>
         <source>Show replay menu items.</source>
-        <translation>Mostrar repetição no menu de ítens.</translation>
+        <translation>Exibir itens do menu de repetição.</translation>
     </message>
     <message>
         <location filename="../src/main.cpp" line="101"/>
         <source>Quit an already running instance.</source>
-        <translation>Fechar uma instância já em execução.</translation>
+        <translation>Encerrar uma instância já em execução.</translation>
     </message>
     <message>
         <location filename="../src/mainwindow.cpp" line="75"/>
         <source>&lt;p style=&apos;white-space:pre&apos;&gt;is the Flight Simulator Network agent for Little Navmap.&lt;/p&gt;&lt;p&gt;This software is licensed under &lt;a href=&quot;http://www.gnu.org/licenses/gpl-3.0&quot;&gt;GPL3&lt;/a&gt; or any later version.&lt;/p&gt;&lt;p&gt;The source code for this application is available at &lt;a href=&quot;https://github.com/albar965&quot;&gt;GitHub&lt;/a&gt;.&lt;/p&gt;&lt;p&gt;More about my projects at &lt;a href=&quot;https://www.littlenavmap.org&quot;&gt;www.littlenavmap.org&lt;/a&gt;.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Copyright 2015-2026 Alexander Barthel&lt;/b&gt;&lt;/p&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;p style=&apos;white-space:pre&apos;&gt;é o agente de rede do Flight Simulator para o Little Navmap.&lt;/p&gt;&lt;p&gt;Este software é licenciado sob a &lt;a href=&quot;http://www.gnu.org/licenses/gpl-3.0&quot;&gt;GPL3&lt;/a&gt; ou qualquer versão posterior.&lt;/p&gt;&lt;p&gt;O código-fonte deste aplicativo está disponível no &lt;a href=&quot;https://github.com/albar965&quot;&gt;GitHub&lt;/a&gt;.&lt;/p&gt;&lt;p&gt;Mais sobre meus projetos em &lt;a href=&quot;https://www.littlenavmap.org&quot;&gt;www.littlenavmap.org&lt;/a&gt;.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Copyright 2015-2026 Alexander Barthel&lt;/b&gt;&lt;/p&gt;</translation>
     </message>
 </context>
 </TS>
