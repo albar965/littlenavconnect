@@ -4,6 +4,14 @@ This text is partially Markdown, hence sometimes strange formatting.
 
 ===============================================================================
 
+# Version 3.2.5
+
+* Disable crash report generated when shutting down on Windows. #1406
+* Updated translation files.
+* Adapted build to Qt 6.12.1.
+
+===============================================================================
+
 # Version 3.2.4.beta
 
 * Updated translation files and finished German translation.
