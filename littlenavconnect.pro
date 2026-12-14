@@ -244,11 +244,12 @@ RESOURCES += \
 ICON = resources/icons/littlenavconnect.icns
 
 TRANSLATIONS = \
+  translations/littlenavconnect_de.ts \
+  translations/littlenavconnect_es.ts \
   translations/littlenavconnect_fr.ts \
   translations/littlenavconnect_it.ts \
-  translations/littlenavconnect_de.ts \
-  translations/littlenavconnect_zh.ts \
-  translations/littlenavconnect_pt_BR.ts
+  translations/littlenavconnect_pt_BR.ts \
+  translations/littlenavconnect_zh.ts
 
 TRANSLATION_LANGUAGES = fr it de zh zh_CN pt pt_BR
 
