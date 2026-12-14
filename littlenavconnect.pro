@@ -258,7 +258,6 @@ TRANSLATION_LANGUAGES = fr it de zh zh_CN pt pt_BR
 OTHER_FILES += \
   $$files(desktop/*, true) \
   $$files(help/*, true) \
-  $$files(simconnect/*, true) \
   .gitignore \
   *.ts \
   BUILD.txt \
@@ -396,26 +395,19 @@ win32 {
   deploy.commands += xcopy /F $$p($$PWD/CHANGELOG.txt) $$p($$DEPLOY_BASE/$$WIN_TARGET_NAME) &&
   deploy.commands += xcopy /F $$p($$PWD/README.txt) $$p($$DEPLOY_BASE/$$WIN_TARGET_NAME) &&
   deploy.commands += xcopy /F $$p($$PWD/LICENSE.txt) $$p($$DEPLOY_BASE/$$WIN_TARGET_NAME) &&
-  deploy.commands += xcopy /F $$p($$PWD/translations/*.qm) $$p($$DEPLOY_BASE/$$WIN_TARGET_NAME/translations) &&
-  deploy.commands += xcopy /F $$p($$ATOOLS_INC_PATH/../translations/*.qm) $$p($$DEPLOY_BASE/$$WIN_TARGET_NAME/translations) &&
   for(TL, TRANSLATION_LANGUAGES) {
     exists($$[QT_INSTALL_TRANSLATIONS]/qt_$${TL}.qm) {
-      deploy.commands += xcopy /F $$p($$[QT_INSTALL_TRANSLATIONS]/qt_$${TL}.qm) $$p($$DEPLOY_BASE/$$WIN_TARGET_NAME/translations) &&
+      deploy.commands += xcopy /F /Y $$p($$[QT_INSTALL_TRANSLATIONS]/qt_$${TL}.qm) $$p($$DEPLOY_BASE/$$WIN_TARGET_NAME/translations) &&
     }
     exists($$[QT_INSTALL_TRANSLATIONS]/qt_$${TL}.qm) {
-      deploy.commands += xcopy /F $$p($$[QT_INSTALL_TRANSLATIONS]/qtbase_$${TL}.qm) $$p($$DEPLOY_BASE/$$WIN_TARGET_NAME/translations) &&
+      deploy.commands += xcopy /F /Y $$p($$[QT_INSTALL_TRANSLATIONS]/qtbase_$${TL}.qm) $$p($$DEPLOY_BASE/$$WIN_TARGET_NAME/translations) &&
     }
   } &&
+  deploy.commands += xcopy /F /Y $$p($$PWD/translations/*.qm) $$p($$DEPLOY_BASE/$$WIN_TARGET_NAME/translations) &&
+  deploy.commands += xcopy /F /Y $$p($$ATOOLS_INC_PATH/../translations/*.qm) $$p($$DEPLOY_BASE/$$WIN_TARGET_NAME/translations) &&
   deploy.commands += xcopy /I /S /E /F /Y $$p($$PWD/help) $$p($$DEPLOY_BASE/$$WIN_TARGET_NAME/help) &&
-  deploy.commands += xcopy /I /S /E /F /Y $$p($$PWD/simconnect) $$p($$DEPLOY_BASE/$$WIN_TARGET_NAME/simconnect) &&
-  contains(QT_ARCH, i386) { # 32 Bit build
-    deploy.commands += move /Y $$p($$DEPLOY_BASE/$$WIN_TARGET_NAME/simconnect/SimConnect.dll) $$p($$DEPLOY_BASE/$$WIN_TARGET_NAME) &&
-  } else { # 64 Bit build
-    deploy.commands += del /f /q $$p($$DEPLOY_BASE/$$WIN_TARGET_NAME/simconnect/SimConnect.dll) &&
-    deploy.commands += del /f /q $$p($$DEPLOY_BASE/$$WIN_TARGET_NAME/simconnect/simconnect.manifest) &&
-    deploy.commands += copy /Y $$p($$SIMCONNECT_PATH_WIN64_MSFS_2024/lib/SimConnect.dll) $$p($$DEPLOY_BASE/$$WIN_TARGET_NAME/SimConnect_msfs_2024.dll) &&
-    deploy.commands += copy /Y $$p($$SIMCONNECT_PATH_WIN64_MSFS_2020/lib/SimConnect.dll) $$p($$DEPLOY_BASE/$$WIN_TARGET_NAME/SimConnect_msfs_2020.dll) &&
-  }
+  deploy.commands += copy /Y $$p($$SIMCONNECT_PATH_WIN64_MSFS_2024/lib/SimConnect.dll) $$p($$DEPLOY_BASE/$$WIN_TARGET_NAME/SimConnect_msfs_2024.dll) &&
+  deploy.commands += copy /Y $$p($$SIMCONNECT_PATH_WIN64_MSFS_2020/lib/SimConnect.dll) $$p($$DEPLOY_BASE/$$WIN_TARGET_NAME/SimConnect_msfs_2020.dll) &&
   deploy.commands += xcopy /F $$p($$[QT_INSTALL_BINS]/libgcc*.dll) $$p($$DEPLOY_BASE/$$WIN_TARGET_NAME) &&
   deploy.commands += xcopy /F $$p($$[QT_INSTALL_BINS]/libstdc*.dll) $$p($$DEPLOY_BASE/$$WIN_TARGET_NAME) &&
   deploy.commands += xcopy /F $$p($$[QT_INSTALL_BINS]/libwinpthread*.dll) $$p($$DEPLOY_BASE/$$WIN_TARGET_NAME) &&
