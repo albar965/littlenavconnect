@@ -1,0 +1,469 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE TS>
+<TS version="2.1" language="ru_RU">
+<context>
+    <name>MainWindow</name>
+    <message>
+        <location filename="../src/mainwindow.cpp" line="116"/>
+        <location filename="../src/mainwindow.cpp" line="615"/>
+        <source> 32-bit</source>
+        <translation> 32-бит</translation>
+    </message>
+    <message>
+        <location filename="../src/mainwindow.cpp" line="114"/>
+        <location filename="../src/mainwindow.cpp" line="613"/>
+        <source> 64-bit</source>
+        <translation> 64-бит</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow.ui" line="139"/>
+        <source>&amp;About Little Navconnect</source>
+        <translation>&amp;О программе Little Navconnect</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow.ui" line="66"/>
+        <source>&amp;File</source>
+        <translation>&amp;Файл</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow.ui" line="72"/>
+        <source>&amp;Help</source>
+        <translation>&amp;Справка</translation>
+    </message>
+    <message>
+        <location filename="../src/mainwindow.cpp" line="802"/>
+        <source>&amp;Hide Window</source>
+        <translation>&amp;Скрыть окно</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow.ui" line="249"/>
+        <source>&amp;Minimize to System Tray</source>
+        <translation>&amp;Свернуть в область уведомлений</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow.ui" line="171"/>
+        <source>&amp;Options ...</source>
+        <translation>&amp;Параметры ...</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow.ui" line="127"/>
+        <source>&amp;Quit</source>
+        <translation>&amp;Выход</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow.ui" line="162"/>
+        <source>&amp;Reset Messages</source>
+        <translation>&amp;Сбросить сообщения</translation>
+    </message>
+    <message>
+        <location filename="../src/mainwindow.cpp" line="853"/>
+        <source>&amp;Restore</source>
+        <translation>&amp;Восстановить</translation>
+    </message>
+    <message>
+        <location filename="../src/mainwindow.cpp" line="802"/>
+        <source>&amp;Restore Window</source>
+        <translation>&amp;Восстановить окно</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow.ui" line="179"/>
+        <source>&amp;Save Replay File ...</source>
+        <translation>&amp;Сохранить файл повтора ...</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow.ui" line="260"/>
+        <source>&amp;Start minimized to System Tray</source>
+        <translation>&amp;Запускать свёрнутым в область уведомлений</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow.ui" line="83"/>
+        <source>&amp;Tools</source>
+        <translation>&amp;Инструменты</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow.ui" line="204"/>
+        <source>&amp;User Manual (Offline, PDF)</source>
+        <translation>&amp;Руководство пользователя (офлайн, PDF)</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow.ui" line="157"/>
+        <source>&amp;User Manual (Online)</source>
+        <translation>&amp;Руководство пользователя (онлайн)</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow.ui" line="91"/>
+        <source>&amp;Window</source>
+        <translation>&amp;Окно</translation>
+    </message>
+    <message>
+        <location filename="../src/mainwindow.cpp" line="542"/>
+        <source>- %1</source>
+        <translation>- %1</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow.ui" line="148"/>
+        <source>About &amp;Qt</source>
+        <translation>О &amp;Qt</translation>
+    </message>
+    <message>
+        <location filename="../src/mainwindow.cpp" line="178"/>
+        <source>Connect to FSX or Prepar3D using SimConnect.</source>
+        <translation>Подключиться к FSX или Prepar3D через SimConnect.</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow.ui" line="218"/>
+        <location filename="../mainwindow.ui" line="221"/>
+        <location filename="../src/mainwindow.cpp" line="181"/>
+        <source>Connect to FSX, Prepar3D or Microsoft Flight Simulator 2020 using SimConnect.</source>
+        <translation>Подключиться к FSX, Prepar3D или Microsoft Flight Simulator 2020 через SimConnect.</translation>
+    </message>
+    <message>
+        <location filename="../src/mainwindow.cpp" line="175"/>
+        <source>Connect to Microsoft Flight Simulator 2020 using SimConnect.</source>
+        <translation>Подключиться к Microsoft Flight Simulator 2020 через SimConnect.</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow.ui" line="235"/>
+        <source>Connect to X-Plane using the Little Xpconnect plugin.</source>
+        <translation>Подключиться к X-Plane через плагин Little Xpconnect.</translation>
+    </message>
+    <message>
+        <location filename="../src/mainwindow.cpp" line="360"/>
+        <source>Connecting to FSX or Prepar3D using SimConnect.</source>
+        <translation>Подключение к FSX или Prepar3D через SimConnect.</translation>
+    </message>
+    <message>
+        <location filename="../src/mainwindow.cpp" line="358"/>
+        <source>Connecting to MSFS using SimConnect.</source>
+        <translation>Подключение к MSFS через SimConnect.</translation>
+    </message>
+    <message>
+        <location filename="../src/mainwindow.cpp" line="367"/>
+        <source>Connecting to X-Plane using the Little Xpconnect plugin.</source>
+        <translation>Подключение к X-Plane через плагин Little Xpconnect.</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow.ui" line="130"/>
+        <source>Ctrl+Q</source>
+        <translation>Ctrl+Q</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow.ui" line="174"/>
+        <source>Ctrl+Shift+,</source>
+        <translation>Ctrl+Shift+,</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow.ui" line="224"/>
+        <source>Ctrl+Shift+F</source>
+        <translation>Ctrl+Shift+F</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow.ui" line="238"/>
+        <source>Ctrl+Shift+X</source>
+        <translation>Ctrl+Shift+X</translation>
+    </message>
+    <message>
+        <location filename="../src/mainwindow.cpp" line="625"/>
+        <source>Data Version %1. Reply Version %2.</source>
+        <translation>Версия данных %1. Версия ответа %2.</translation>
+    </message>
+    <message>
+        <location filename="../src/mainwindow.cpp" line="474"/>
+        <location filename="../src/mainwindow.cpp" line="745"/>
+        <location filename="../src/mainwindow.cpp" line="790"/>
+        <source>Do not &amp;show this dialog again.</source>
+        <translation>&amp;Больше не показывать это окно.</translation>
+    </message>
+    <message>
+        <location filename="../src/mainwindow.cpp" line="177"/>
+        <source>FSX or Prepar3D</source>
+        <translation>FSX или Prepar3D</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow.ui" line="215"/>
+        <location filename="../src/mainwindow.cpp" line="180"/>
+        <source>FSX, Prepar3D or MSFS</source>
+        <translation>FSX, Prepar3D или MSFS</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow.ui" line="14"/>
+        <source>Little Navconnect</source>
+        <translation>Little Navconnect</translation>
+    </message>
+    <message>
+        <location filename="../src/mainwindow.cpp" line="174"/>
+        <source>MSFS</source>
+        <translation>MSFS</translation>
+    </message>
+    <message>
+        <location filename="../src/mainwindow.cpp" line="399"/>
+        <source>Open Replay</source>
+        <translation>Открыть повтор</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow.ui" line="184"/>
+        <source>Open Replay &amp;File ...</source>
+        <translation>&amp;Открыть файл повтора ...</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow.ui" line="187"/>
+        <source>Open Replay File</source>
+        <translation>Открыть файл повтора</translation>
+    </message>
+    <message>
+        <location filename="../src/mainwindow.cpp" line="384"/>
+        <location filename="../src/mainwindow.cpp" line="399"/>
+        <source>Replay Files (*.replay);;All Files (*)</source>
+        <translation>Файлы повторов (*.replay);;Все файлы (*)</translation>
+    </message>
+    <message>
+        <location filename="../src/mainwindow.cpp" line="384"/>
+        <source>Save Replay</source>
+        <translation>Сохранить повтор</translation>
+    </message>
+    <message>
+        <location filename="../src/mainwindow.cpp" line="708"/>
+        <source>Server running.</source>
+        <translation>Сервер работает.</translation>
+    </message>
+    <message>
+        <location filename="../src/mainwindow.cpp" line="693"/>
+        <source>Starting server. This can take some time ...</source>
+        <translation>Запуск сервера. Это может занять некоторое время ...</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow.ui" line="263"/>
+        <source>Startup minimized to the System Tray</source>
+        <translation>Запускать свёрнутым в область уведомлений</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow.ui" line="192"/>
+        <location filename="../mainwindow.ui" line="195"/>
+        <source>Stop Saving or Loading of Replay</source>
+        <translation>Остановить сохранение или загрузку повтора</translation>
+    </message>
+    <message>
+        <location filename="../src/mainwindow.cpp" line="743"/>
+        <source>The program will keep running in the system tray.
+Select &quot;Quit&quot; in the context menu of the system tray entry to terminate the program.</source>
+        <translation>Программа продолжит работу в области уведомлений.
+Чтобы завершить работу, выберите «Выход» в контекстном меню значка программы.</translation>
+    </message>
+    <message>
+        <location filename="../src/mainwindow.cpp" line="788"/>
+        <source>There are still applications connected.
+Really Quit?</source>
+        <translation>К программе всё ещё подключены другие приложения.
+Выйти из программы?</translation>
+    </message>
+    <message>
+        <location filename="../src/mainwindow.cpp" line="472"/>
+        <source>There are still applications connected.
+Really change the Network Port?</source>
+        <translation>К программе всё ещё подключены другие приложения.
+Изменить сетевой порт?</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow.ui" line="104"/>
+        <source>Toolbar</source>
+        <translation>Панель инструментов</translation>
+    </message>
+    <message>
+        <location filename="../src/mainwindow.cpp" line="621"/>
+        <source>Version %1 (revision %2).</source>
+        <translation>Версия %1 (ревизия %2).</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow.ui" line="232"/>
+        <source>X-Plane</source>
+        <translation>X-Plane</translation>
+    </message>
+</context>
+<context>
+    <name>OptionsDialog</name>
+    <message>
+        <location filename="../optionsdialog.ui" line="143"/>
+        <source> NM</source>
+        <translation> NM</translation>
+    </message>
+    <message>
+        <location filename="../optionsdialog.ui" line="31"/>
+        <source> ms</source>
+        <translation> мс</translation>
+    </message>
+    <message>
+        <location filename="../optionsdialog.ui" line="111"/>
+        <source>&amp;AI fetch radius (not used for X-Plane):</source>
+        <translation>&amp;Радиус получения ВС ИИ (кроме X-Plane):</translation>
+    </message>
+    <message>
+        <location filename="../optionsdialog.ui" line="83"/>
+        <source>&amp;Hide hostname and IP in log window</source>
+        <translation>&amp;Скрыть имя компьютера и IP-адрес в журнале</translation>
+    </message>
+    <message>
+        <location filename="../optionsdialog.ui" line="50"/>
+        <source>&amp;Network Port:</source>
+        <translation>&amp;Сетевой порт:</translation>
+    </message>
+    <message>
+        <location filename="../optionsdialog.ui" line="162"/>
+        <source>&amp;Update Time Interval:</source>
+        <translation>&amp;Интервал обновления:</translation>
+    </message>
+    <message>
+        <location filename="../optionsdialog.ui" line="28"/>
+        <source>Allowed range is 50 milliseconds up to 2 seconds.  Little Navconnect fetches data from Flight Simulator and sends it to all clients (i.e. Little Navmap) using this time interval.</source>
+        <translation>Допустимый интервал — от 50 миллисекунд до 2 секунд. С этим интервалом Little Navconnect получает данные из симулятора и передаёт их всем клиентам, включая Little Navmap.</translation>
+    </message>
+    <message>
+        <location filename="../optionsdialog.ui" line="22"/>
+        <source>Allowed range is 50 up to 5000 milliseconds (5 seconds).
+Little Navconnect fetches data from Flight Simulator and sends it to all clients (i.e. Little Navmap) using this time interval.
+Lower values will result in a more fluid aircraft movement but can potentially induce stutters in the simulator.
+Use higher values (i.e. slower update rates) if you have a slow network or experience problems.</source>
+        <translation>Допустимый интервал — от 50 до 5000 миллисекунд (5 секунд).
+С этим интервалом Little Navconnect получает данные из симулятора и передаёт их всем клиентам, включая Little Navmap.
+При меньшем интервале движение самолётов отображается плавнее, но в симуляторе возможны рывки.
+Если сеть медленная или возникают проблемы, увеличьте интервал между обновлениями.</translation>
+    </message>
+    <message>
+        <location filename="../optionsdialog.ui" line="137"/>
+        <source>Changes the radius around the user aircraft that is used to include AI or multiplayer aircraft.
+Using higher values with a lot of AI or multiplayer aircraft might induce stutters in the simulator.
+The unit is always nautical miles (1 NM equals to 1.852 km).
+FSX, P3D and MSFS allow a maximum of 105 NM.</source>
+        <translation>Радиус вокруг вашего ВС, в пределах которого учитываются ВС ИИ или сетевой игры.
+При большом радиусе и большом числе ВС ИИ или сетевой игры в симуляторе возможны рывки.
+Единица измерения — всегда морские мили (1 NM = 1,852 км).
+FSX, P3D и MSFS допускают максимум 105 NM.</translation>
+    </message>
+    <message>
+        <location filename="../optionsdialog.ui" line="60"/>
+        <location filename="../optionsdialog.ui" line="63"/>
+        <source>Deselect to disable fetching and transmission of AI or multiplayer aircraft</source>
+        <translation>Снимите флажок, чтобы отключить получение и передачу ВС ИИ или сетевой игры</translation>
+    </message>
+    <message>
+        <location filename="../optionsdialog.ui" line="121"/>
+        <location filename="../optionsdialog.ui" line="124"/>
+        <source>Deselect to disable fetching and transmission of AI or multiplayer ships. This option does not apply to X-Plane.</source>
+        <translation>Снимите флажок, чтобы отключить получение и передачу судов ИИ или сетевой игры. Для X-Plane не действует.</translation>
+    </message>
+    <message>
+        <location filename="../optionsdialog.ui" line="66"/>
+        <source>Fetch AI or &amp;multiplayer aircraft</source>
+        <translation>Получать ВС ИИ или &amp;сетевой игры</translation>
+    </message>
+    <message>
+        <location filename="../optionsdialog.ui" line="127"/>
+        <source>Fetch AI or multiplayer &amp;ships</source>
+        <translation>Получать с&amp;уда ИИ или сетевой игры</translation>
+    </message>
+    <message>
+        <location filename="../optionsdialog.ui" line="14"/>
+        <source>Little Navconnect - Options</source>
+        <translation>Little Navconnect - Параметры</translation>
+    </message>
+    <message>
+        <location filename="../optionsdialog.ui" line="76"/>
+        <source>Select this if you do not want to reveal your hostname or IP address in the log window.
+This can be useful for streaming sessions where others can see your desktop.</source>
+        <translation>Установите флажок, чтобы скрыть имя компьютера и IP-адрес в окне журнала.
+Это полезно во время трансляций, когда зрители видят ваш рабочий стол.</translation>
+    </message>
+    <message>
+        <location filename="../optionsdialog.ui" line="80"/>
+        <source>Select this if you do not want to reveal your hostname or IP address in the log window.\nThis can be useful for streaming sessions where others can see your desktop.</source>
+        <translation>Установите флажок, чтобы скрыть имя компьютера и IP-адрес в окне журнала.\nЭто полезно во время трансляций, когда зрители видят ваш рабочий стол.</translation>
+    </message>
+    <message>
+        <location filename="../optionsdialog.ui" line="90"/>
+        <source>This can normally be left at default.
+Change this value only if another application occupies this port and
+you get an error message like &quot;The bound address is already in use&quot;.</source>
+        <translation>Обычно подходит значение по умолчанию.
+Измените его, только если порт занят другим приложением и
+появляется сообщение об ошибке «Адрес уже используется».</translation>
+    </message>
+    <message>
+        <location filename="../optionsdialog.ui" line="95"/>
+        <source>This can normally be left at default.\nChange this value only if another application occupies this port and \nyou get an error message like &quot;The bound address is already in use&quot;.</source>
+        <translation>Обычно подходит значение по умолчанию.\nИзмените его, только если порт занят другим приложением и\nпоявляется сообщение об ошибке «Адрес уже используется».</translation>
+    </message>
+</context>
+<context>
+    <name>QObject</name>
+    <message>
+        <location filename="../src/mainwindow.cpp" line="75"/>
+        <source>&lt;p style=&apos;white-space:pre&apos;&gt;is the Flight Simulator Network agent for Little Navmap.&lt;/p&gt;&lt;p&gt;This software is licensed under &lt;a href=&quot;http://www.gnu.org/licenses/gpl-3.0&quot;&gt;GPL3&lt;/a&gt; or any later version.&lt;/p&gt;&lt;p&gt;The source code for this application is available at &lt;a href=&quot;https://github.com/albar965&quot;&gt;GitHub&lt;/a&gt;.&lt;/p&gt;&lt;p&gt;More about my projects at &lt;a href=&quot;https://www.littlenavmap.org&quot;&gt;www.littlenavmap.org&lt;/a&gt;.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Copyright 2015-2026 Alexander Barthel&lt;/b&gt;&lt;/p&gt;</source>
+        <translation>&lt;p style=&apos;white-space:pre&apos;&gt;обеспечивает сетевое подключение Little Navmap к авиасимулятору.&lt;/p&gt;&lt;p&gt;Программа распространяется на условиях лицензии &lt;a href=&quot;http://www.gnu.org/licenses/gpl-3.0&quot;&gt;GPL3&lt;/a&gt; или более поздней версии.&lt;/p&gt;&lt;p&gt;Исходный код приложения доступен на &lt;a href=&quot;https://github.com/albar965&quot;&gt;GitHub&lt;/a&gt;.&lt;/p&gt;&lt;p&gt;Подробнее о моих проектах на сайте &lt;a href=&quot;https://www.littlenavmap.org&quot;&gt;www.littlenavmap.org&lt;/a&gt;.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Copyright 2015-2026 Alexander Barthel&lt;/b&gt;&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <location filename="../src/main.cpp" line="122"/>
+        <source>Configuration:</source>
+        <translation>Конфигурация:</translation>
+    </message>
+    <message>
+        <location filename="../src/main.cpp" line="80"/>
+        <source>Load replay data from &lt;file&gt;.</source>
+        <translation>Загрузить данные повтора из файла &lt;файл&gt;.</translation>
+    </message>
+    <message>
+        <location filename="../src/main.cpp" line="120"/>
+        <source>Log files:</source>
+        <translation>Файлы журналов:</translation>
+    </message>
+    <message>
+        <location filename="../src/main.cpp" line="101"/>
+        <source>Quit an already running instance.</source>
+        <translation>Завершить работу уже запущенного экземпляра программы.</translation>
+    </message>
+    <message>
+        <location filename="../src/main.cpp" line="76"/>
+        <source>Save replay data to &lt;file&gt;.</source>
+        <translation>Сохранить данные повтора в файл &lt;файл&gt;.</translation>
+    </message>
+    <message>
+        <location filename="../src/main.cpp" line="98"/>
+        <source>Show replay menu items.</source>
+        <translation>Показать команды повтора в меню.</translation>
+    </message>
+    <message>
+        <location filename="../src/main.cpp" line="89"/>
+        <source>Update whazzup file &lt;file&gt; using VATSIM format during replay.</source>
+        <translation>Во время повтора обновлять файл whazzup &lt;файл&gt; в формате VATSIM.</translation>
+    </message>
+    <message>
+        <location filename="../src/main.cpp" line="94"/>
+        <source>Update whazzup file every &lt;seconds&gt; during replay.</source>
+        <translation>Во время повтора обновлять файл whazzup каждые &lt;секунды&gt; с.</translation>
+    </message>
+    <message>
+        <location filename="../src/main.cpp" line="84"/>
+        <source>Use speed factor &lt;speed&gt; for replay.</source>
+        <translation>Воспроизводить повтор с коэффициентом скорости &lt;скорость&gt;.</translation>
+    </message>
+    <message>
+        <location filename="../src/main.cpp" line="77"/>
+        <location filename="../src/main.cpp" line="81"/>
+        <location filename="../src/main.cpp" line="90"/>
+        <source>file</source>
+        <translation>файл</translation>
+    </message>
+    <message>
+        <location filename="../src/main.cpp" line="95"/>
+        <source>seconds</source>
+        <translation>секунды</translation>
+    </message>
+    <message>
+        <location filename="../src/main.cpp" line="85"/>
+        <source>speed</source>
+        <translation>скорость</translation>
+    </message>
+    <message>
+        <source>&lt;p style=&apos;white-space:pre&apos;&gt;is the Flight Simulator Network agent for Little Navmap.&lt;/p&gt;&lt;p&gt;This software is licensed under &lt;a href=&quot;http://www.gnu.org/licenses/gpl-3.0&quot;&gt;GPL3&lt;/a&gt; or any later version.&lt;/p&gt;&lt;p&gt;The source code for this application is available at &lt;a href=&quot;https://github.com/albar965&quot;&gt;GitHub&lt;/a&gt;.&lt;/p&gt;&lt;p&gt;More about my projects at &lt;a href=&quot;https://www.littlenavmap.org&quot;&gt;www.littlenavmap.org&lt;/a&gt;.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Copyright 2015-2025 Alexander Barthel&lt;/b&gt;&lt;/p&gt;</source>
+        <translation type="vanished">&lt;p style=&apos;white-space:pre&apos;&gt;обеспечивает сетевое подключение Little Navmap к авиасимулятору.&lt;/p&gt;&lt;p&gt;Программа распространяется на условиях лицензии &lt;a href=&quot;http://www.gnu.org/licenses/gpl-3.0&quot;&gt;GPL3&lt;/a&gt; или более поздней версии.&lt;/p&gt;&lt;p&gt;Исходный код приложения доступен на &lt;a href=&quot;https://github.com/albar965&quot;&gt;GitHub&lt;/a&gt;.&lt;/p&gt;&lt;p&gt;Подробнее о моих проектах на сайте &lt;a href=&quot;https://www.littlenavmap.org&quot;&gt;www.littlenavmap.org&lt;/a&gt;.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Copyright 2015-2025 Alexander Barthel&lt;/b&gt;&lt;/p&gt;</translation>
+    </message>
+</context>
+</TS>

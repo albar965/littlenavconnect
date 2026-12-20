@@ -249,12 +249,10 @@ TRANSLATIONS = \
   translations/littlenavconnect_fr.ts \
   translations/littlenavconnect_it.ts \
   translations/littlenavconnect_pt_BR.ts \
+  translations/littlenavconnect_ru.ts \
   translations/littlenavconnect_zh.ts
 
-TRANSLATION_LANGUAGES = fr it de zh zh_CN pt pt_BR
-
-# littlenavconnect_nl.ts
-# littlenavconnect_es.ts
+TRANSLATION_LANGUAGES = de es fr it pt_BR ru zh
 
 OTHER_FILES += \
   $$files(desktop/*, true) \
